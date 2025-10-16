@@ -1,0 +1,962 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8" />
+<meta name="author" content="PTC"/>
+<meta name="description" content="Windchill PDMLink"/>
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<title>Windchill PDMLink</title><script type="text/javascript">var ie8_404_fix=1;</script>
+<base id='basehref' href="http://vpsplm05.chnsoftcell.com/Windchill/"/><LINK REL=stylesheet HREF="netmarkets/css/windchill-base.css" TYPE="text/css">
+<LINK REL=stylesheet HREF="netmarkets/javascript/ext/resources/css/ext-sandbox.css" TYPE="text/css">
+<LINK REL=stylesheet id="theme0" HREF="netmarkets/themes/windchill/xtheme-windchill.css" TYPE="text/css">
+<LINK REL=stylesheet id="theme1" HREF="custom/custom.css" TYPE="text/css">
+<script type="text/javascript" src="netmarkets/javascript/util/windchill-libs.js"></script>
+<script type="text/javascript" src="netmarkets/javascript/ext/adapter/ext/ext-base.js"></script>
+<script type="text/javascript" src="netmarkets/javascript/util/ext-and-extensions.js"></script>
+<script type="text/javascript" src="netmarkets/javascript/util/jstable-all.js"></script>
+<script type="text/javascript" src="netmarkets/javascript/util/windchill-all.js"></script>
+<script type="text/javascript" src="netmarkets\javascript\navigation\navigationToExternal.js"></script>
+<script type="text/javascript" src="core-ui/2.2/lib/jquery.min.js"></script>
+<script type="text/javascript" src="core-ui/2.2/lib/jquery-ui/jquery-ui-custom.min.js"></script>
+<script type="text/javascript" src="core-ui/2.2/lib/angular/angular.min.js"></script>
+<script type="text/javascript" src="apps/Windchill/jquery_noconflict.js"></script>
+<script type="text/javascript">  
+    PTC.nonce = 'dDfXF\x2FIQho58NzsWFVKdZJxx3tkLfl57IW\x2B9erxzxNsKA0FkO3i\x2BYcNWyP0QRVB\x2BOgSiWN1k07NGBgwgRALjL8QlsbZFBQFvAFOedape98wFX354BHy1QLBKyd9OXlx1AVSdbZFkxN4MD3piF2Ktc7lnuw\x3D\x3D';
+</script>
+<meta name="gwt:property" content="locale=en_US"/>
+<script type="text/javascript">
+    isWizardWindow = FALSE_FUNC; 
+    PTC.navigation.LICENSE_ALERT = 'You have license notifications.';
+    PTC.navigation.LICENSE_NOTIFICATION_NUMBER = '0';
+    PTC.navigation.LICENSE_ALERT_TITLE = 'License Alert';
+    PTC.navigation.LICENSE_NOTIFICATION_TOOLTIP = 'View license notifications.';
+    PTC.navigation.HEADER_CLASS = 'pdmlApplLogo windchillLogo';
+    //PTC.navigation.NAVIGATION_TITLE = 'Navigation';
+    //PTC.navigation.GLOBAL_USER = 'wcadmin';
+    //PTC.navigation.GLOBAL_USER_ID = 'wcadmin';
+    var navigatorMainTabs = [
+   {"accesskey":"S","tooltip":"Search","id":"object_search_navigation","title":"<u class='mnemonic'>S<\/u>earch","subTabs":[{"treeLoader":{"dataUrl":"servlet/navigation_list"},"root":{"icon":"netmarkets/images/default_leaf.png","id":"historySaved","text":"Search History and Saved Searches","href":"ptc1/historySaved/list"},"id":"historySavedNavigation","title":"Search History and Saved Searches","url":"ptc1/search/historySavedSearchDisplay"},{"treeLoader":{"dataUrl":"servlet/navigation_list"},"root":{"icon":"netmarkets/images/default_leaf.png","id":"advanced","text":"Advanced Search","href":"ptc1/advanced/list"},"id":"advancedNavigation","title":"Advanced Search","url":"wtcore/jsp/com/ptc/windchill/search/Search.jsp"}]},
+   {"accesskey":"W","isAccordion":true,"tooltip":"Browse","id":"object_main_navigation","title":"Bro<u class='mnemonic'>w<\/u>se","subTabs":[{"treeLoader":{"dataUrl":"servlet/navigation_list"},"root":{"icon":"netmarkets/images/navigator_recentContexts.png","id":"recentContexts","text":"Recently Visited","href":"ptc1/recentContexts/list"},"icon":"netmarkets/images/navigator_recentContexts.png","id":"recentContextsNavigation","title":"Recently Visited"},{"listActionUrl":"app/#ptc1/comp/netmarkets.product.list","treeLoader":{"dataUrl":"servlet/navigation_list"},"root":{"icon":"netmarkets/images/navigator_product.png","id":"product","text":"Recent Products","href":"ptc1/product/list"},"listActionTitle":"View All","icon":"netmarkets/images/navigator_product.png","id":"productNavigation","title":"Recent Products","listActionTip":"View All Products"},{"listActionUrl":"app/#ptc1/comp/netmarkets.library.list","treeLoader":{"dataUrl":"servlet/navigation_list"},"root":{"icon":"netmarkets/images/navigator_library.png","id":"library","text":"Recent Libraries","href":"ptc1/library/list"},"listActionTitle":"View All","icon":"netmarkets/images/navigator_library.png","id":"libraryNavigation","title":"Recent Libraries","listActionTip":"View All Libraries"},{"treeLoader":{"dataUrl":"servlet/navigation_list"},"root":{"icon":"netmarkets/images/navigator_change.png","id":"change","text":"Changes","href":"ptc1/change/list"},"icon":"netmarkets/images/navigator_change.png","id":"changeNavigation","title":"Changes"},{"listActionUrl":"app/#ptc1/org/list","treeLoader":{"dataUrl":"servlet/navigation_list"},"root":{"icon":"netmarkets/images/navigator_org.png","id":"org","text":"Organizations","href":"ptc1/org/list"},"listActionTitle":"View All","icon":"netmarkets/images/navigator_org.png","id":"orgNavigation","title":"Organizations","listActionTip":"View All Organizations"},{"treeLoader":{"dataUrl":"servlet/navigation_list"},"root":{"icon":"netmarkets/images/navigator_site.png","id":"site","text":"Site","href":"ptc1/site/listUtilities?oid=OR:wt.inf.container.ExchangeContainer:6"},"icon":"netmarkets/images/navigator_site.png","id":"siteNavigation","title":"Site"},{"treeLoader":{"dataUrl":"servlet/navigation_list"},"root":{"icon":"netmarkets/images/navigator_customization.png","id":"customization","text":"Customization","href":"ptc1/carambola/customization/examples/picker/picker?tab=customization"},"icon":"netmarkets/images/navigator_customization.png","id":"customizationNavigation","title":"Customization"}]}
+];
+</script>
+</head>
+<body class="wcshell" onload="initwcshell();" >
+<SCRIPT LANGUAGE="Javascript">
+var timeZoneDisplayNames = {
+
+  '-300' :  {
+     'displayName': 'EST',
+     'daylightSavingName': 'EDT',
+     'useDayLightTime': true
+  },
+  '-180' :  {
+     'displayName': 'BRT',
+     'daylightSavingName': 'BRST',
+     'useDayLightTime': false
+  },
+  '600' :  {
+     'displayName': 'VLAT',
+     'daylightSavingName': 'VLAST',
+     'useDayLightTime': false
+  },
+  '180' :  {
+     'displayName': 'EAT',
+     'daylightSavingName': 'EAST',
+     'useDayLightTime': false
+  },
+  '480' :  {
+     'displayName': 'HKT',
+     'daylightSavingName': 'HKST',
+     'useDayLightTime': false
+  },
+  '180' :  {
+     'displayName': 'AST',
+     'daylightSavingName': 'ADT',
+     'useDayLightTime': false
+  },
+  '120' :  {
+     'displayName': 'EET',
+     'daylightSavingName': 'EEST',
+     'useDayLightTime': false
+  },
+  '-120' :  {
+     'displayName': 'GST',
+     'daylightSavingName': 'GDT',
+     'useDayLightTime': false
+  },
+  '180' :  {
+     'displayName': 'MSK',
+     'daylightSavingName': 'MSD',
+     'useDayLightTime': false
+  },
+  '300' :  {
+     'displayName': 'PKT',
+     'daylightSavingName': 'PKST',
+     'useDayLightTime': false
+  },
+  '-600' :  {
+     'displayName': 'HST',
+     'daylightSavingName': 'HDT',
+     'useDayLightTime': false
+  },
+  '0' :  {
+     'displayName': 'GMT',
+     'daylightSavingName': 'BST',
+     'useDayLightTime': true
+  },
+  '480' :  {
+     'displayName': 'AWST',
+     'daylightSavingName': 'AWDT',
+     'useDayLightTime': false
+  },
+  '570' :  {
+     'displayName': 'ACST',
+     'daylightSavingName': 'ACDT',
+     'useDayLightTime': false
+  },
+  '180' :  {
+     'displayName': 'AST',
+     'daylightSavingName': 'ADT',
+     'useDayLightTime': false
+  },
+  '60' :  {
+     'displayName': 'CET',
+     'daylightSavingName': 'CEST',
+     'useDayLightTime': true
+  },
+  '0' :  {
+     'displayName': 'WET',
+     'daylightSavingName': 'WEST',
+     'useDayLightTime': true
+  },
+  '480' :  {
+     'displayName': 'CST',
+     'daylightSavingName': 'CDT',
+     'useDayLightTime': false
+  },
+  '-300' :  {
+     'displayName': 'COT',
+     'daylightSavingName': 'COST',
+     'useDayLightTime': false
+  },
+  '330' :  {
+     'displayName': 'IST',
+     'daylightSavingName': 'IDT',
+     'useDayLightTime': false
+  },
+  '-600' :  {
+     'displayName': 'HAST',
+     'daylightSavingName': 'HADT',
+     'useDayLightTime': true
+  },
+  '270' :  {
+     'displayName': 'AFT',
+     'daylightSavingName': 'AFST',
+     'useDayLightTime': false
+  },
+  '-60' :  {
+     'displayName': 'EGT',
+     'daylightSavingName': 'EGST',
+     'useDayLightTime': true
+  },
+  '120' :  {
+     'displayName': 'EET',
+     'daylightSavingName': 'EEST',
+     'useDayLightTime': true
+  },
+  '120' :  {
+     'displayName': 'EET',
+     'daylightSavingName': 'EEST',
+     'useDayLightTime': true
+  },
+  '-300' :  {
+     'displayName': 'EST',
+     'daylightSavingName': 'EDT',
+     'useDayLightTime': true
+  },
+  '-60' :  {
+     'displayName': 'AZOT',
+     'daylightSavingName': 'AZOST',
+     'useDayLightTime': true
+  },
+  '60' :  {
+     'displayName': 'CET',
+     'daylightSavingName': 'CEST',
+     'useDayLightTime': true
+  },
+  '120' :  {
+     'displayName': 'CAT',
+     'daylightSavingName': 'CAST',
+     'useDayLightTime': false
+  },
+  '0' :  {
+     'displayName': 'GMT',
+     'daylightSavingName': 'GMT',
+     'useDayLightTime': false
+  },
+  '-540' :  {
+     'displayName': 'AKST',
+     'daylightSavingName': 'AKDT',
+     'useDayLightTime': true
+  },
+  '-360' :  {
+     'displayName': 'CST',
+     'daylightSavingName': 'CDT',
+     'useDayLightTime': true
+  },
+  '540' :  {
+     'displayName': 'YAKT',
+     'daylightSavingName': 'YAKST',
+     'useDayLightTime': false
+  },
+  '-240' :  {
+     'displayName': 'AST',
+     'daylightSavingName': 'ADT',
+     'useDayLightTime': true
+  },
+  '-360' :  {
+     'displayName': 'CST',
+     'daylightSavingName': 'CDT',
+     'useDayLightTime': false
+  },
+  '720' :  {
+     'displayName': 'FJT',
+     'daylightSavingName': 'FJST',
+     'useDayLightTime': true
+  },
+  '60' :  {
+     'displayName': 'CET',
+     'daylightSavingName': 'CEST',
+     'useDayLightTime': true
+  },
+  '720' :  {
+     'displayName': 'NZST',
+     'daylightSavingName': 'NZDT',
+     'useDayLightTime': true
+  },
+  '0' :  {
+     'displayName': 'WET',
+     'daylightSavingName': 'WEST',
+     'useDayLightTime': false
+  },
+  '-240' :  {
+     'displayName': 'VET',
+     'daylightSavingName': 'VEST',
+     'useDayLightTime': false
+  },
+  '210' :  {
+     'displayName': 'IRST',
+     'daylightSavingName': 'IRDT',
+     'useDayLightTime': false
+  },
+  '360' :  {
+     'displayName': 'BDT',
+     'daylightSavingName': 'BDST',
+     'useDayLightTime': false
+  },
+  '660' :  {
+     'displayName': 'MAGT',
+     'daylightSavingName': 'MAGST',
+     'useDayLightTime': false
+  },
+  '480' :  {
+     'displayName': 'CST',
+     'daylightSavingName': 'CDT',
+     'useDayLightTime': false
+  },
+  '-360' :  {
+     'displayName': 'CST',
+     'daylightSavingName': 'CDT',
+     'useDayLightTime': false
+  },
+  '420' :  {
+     'displayName': 'ICT',
+     'daylightSavingName': 'ICST',
+     'useDayLightTime': false
+  },
+  '600' :  {
+     'displayName': 'ChST',
+     'daylightSavingName': 'ChDT',
+     'useDayLightTime': false
+  },
+  '-210' :  {
+     'displayName': 'NST',
+     'daylightSavingName': 'NDT',
+     'useDayLightTime': true
+  },
+  '240' :  {
+     'displayName': 'GST',
+     'daylightSavingName': 'GDT',
+     'useDayLightTime': false
+  },
+  '-420' :  {
+     'displayName': 'MST',
+     'daylightSavingName': 'MDT',
+     'useDayLightTime': true
+  },
+  '60' :  {
+     'displayName': 'CET',
+     'daylightSavingName': 'CEST',
+     'useDayLightTime': true
+  },
+  '-180' :  {
+     'displayName': 'ART',
+     'daylightSavingName': 'ARST',
+     'useDayLightTime': false
+  },
+  '540' :  {
+     'displayName': 'KST',
+     'daylightSavingName': 'KDT',
+     'useDayLightTime': false
+  },
+  '600' :  {
+     'displayName': 'AEST',
+     'daylightSavingName': 'AEDT',
+     'useDayLightTime': true
+  },
+  '780' :  {
+     'displayName': 'WSST',
+     'daylightSavingName': 'WSDT',
+     'useDayLightTime': false
+  },
+  '540' :  {
+     'displayName': 'JST',
+     'daylightSavingName': 'JDT',
+     'useDayLightTime': false
+  },
+  '570' :  {
+     'displayName': 'ACST',
+     'daylightSavingName': 'ACDT',
+     'useDayLightTime': true
+  },
+  '330' :  {
+     'displayName': 'IST',
+     'daylightSavingName': 'IDT',
+     'useDayLightTime': false
+  },
+  '480' :  {
+     'displayName': 'SGT',
+     'daylightSavingName': 'SGST',
+     'useDayLightTime': false
+  },
+  '-420' :  {
+     'displayName': 'MST',
+     'daylightSavingName': 'MDT',
+     'useDayLightTime': false
+  },
+  '-480' :  {
+     'displayName': 'PST',
+     'daylightSavingName': 'PDT',
+     'useDayLightTime': true
+  },
+  '600' :  {
+     'displayName': 'AEST',
+     'daylightSavingName': 'AEDT',
+     'useDayLightTime': false
+  },
+  '-360' :  {
+     'displayName': 'CST',
+     'daylightSavingName': 'CDT',
+     'useDayLightTime': true
+  },
+  '-60' :  {
+     'displayName': 'CVT',
+     'daylightSavingName': 'CVST',
+     'useDayLightTime': false
+  },
+  '300' :  {
+     'displayName': 'YEKT',
+     'daylightSavingName': 'YEKST',
+     'useDayLightTime': false
+  },
+  '120' :  {
+     'displayName': 'EET',
+     'daylightSavingName': 'EEST',
+     'useDayLightTime': true
+  },
+  '120' :  {
+     'displayName': 'IST',
+     'daylightSavingName': 'IDT',
+     'useDayLightTime': true
+  }
+};
+var rawOffsetAsPerTimeZonePref = null;
+function formatDate(date, applyTimeZonePref, isDateOnly) {
+if(isApplyTimeZonePreference(applyTimeZonePref)) {// # D-25046 (Version One) : Added isAutomationTest check, so that timezone preference value is honoured in case of automation test as well. 
+  var utc_time_in_ms = date.getTime() + (date.getTimezoneOffset() * 60000);
+  // in trail replay mode, offset the actual value of time to the preference based time zone
+  var standard_time_in_tz = utc_time_in_ms + (19800000);
+  date = new Date(standard_time_in_tz);
+  rawOffsetAsPerTimeZonePref = (330);
+} // isWfTrlReplay() check ends
+var yyyy = date.getFullYear();
+var MM = (date.getMonth() + 1);
+if ( MM < 10 ) MM = "0" + MM;
+var dd = date.getDate();
+if (dd < 10 ) dd = "0" + dd;
+var HH = date.getHours();
+if (HH < 10 ) HH = "0" + HH;
+var mm = date.getMinutes();
+if (mm < 10 ) mm = "0" + mm;
+var timeZoneShortDisplayName = '';
+var timeZoneDisplayNameInfo = getClientTimeZoneDisplayNameInfo(applyTimeZonePref);
+if (timeZoneDisplayNameInfo) {
+  timeZoneShortDisplayName = timeZoneDisplayNameInfo['displayName'];
+  if (timeZoneDisplayNameInfo['useDayLightTime']) {
+    if (!(date instanceof Date)){
+      date = new Date(date.toString());
+    }
+    if (date.isDST()) {
+       timeZoneShortDisplayName = timeZoneDisplayNameInfo['daylightSavingName'];
+    }
+  }
+}
+var zzz = timeZoneShortDisplayName;
+var date_str = ""  + yyyy + "-" + MM + "-" + dd + " " + HH + ":" + mm + " " + zzz;
+var dateOnly_str = ""  + yyyy + "-" + MM + "-" + dd + " " + " ";
+if(isDateOnly) {
+return dateOnly_str.trim();
+}
+return date_str.trim();
+}
+</SCRIPT>
+<script type="text/javascript">
+PTC.attributeHelper._initializeCache = function() {};
+PTC.attributeHelper.set("Boolean", {
+   "TRUE": "Yes",
+   "FALSE": "No",
+   "UNSET": "Undefined"
+});
+PTC.attributeHelper.set("InfoPage", {
+   "icon": "netmarkets/images/details.gif",
+   "title": "View information",
+   "url": "http://vpsplm05.chnsoftcell.com/Windchill/app/#ptc1/tcomp/infoPage"
+});
+PTC.attributeHelper.set("ActionsMenu", {
+   "url": "http://vpsplm05.chnsoftcell.com/Windchill/servlet/ActionsMenu",
+   "label": "Actions"
+});
+PTC.attributeHelper.set("DateRenderer", formatDate);
+PTC.attributeHelper.set("HCHOverviewHREF", 'https://support.ptc.com/help/windchill/r12.1.2.0/index.html?id=WHCCategories&locale=en-US');
+PTC.attributeHelper.set("NewandChanged_Section_Intro", 'https://support.ptc.com/help/windchill/r12.1.2.0/index.html?id=NewandChanged_Section_Intro&locale=en-US');
+PTC.attributeHelper.set("createHyperlinks", true);
+PTC.properties.setWTProperty("com.ptc.netmarkets.javascript.tableColumnFilteringEnabled", 'false');
+var NAVIGATOR_PANEL_ENABLED = "com.ptc.netmarkets.javascript.navigatorPanelEnabled";
+if(PTC.attributeHelper._cache[NAVIGATOR_PANEL_ENABLED] == null || PTC.attributeHelper._cache[NAVIGATOR_PANEL_ENABLED] == undefined)
+    PTC.attributeHelper.set(NAVIGATOR_PANEL_ENABLED, true);
+// Flow Server messages
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1001', 'Unable to connect to the server.');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1002', 'Request timed out.');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1003', 'Request cancelled.');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1004', 'Response cannot be processed.');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1005', 'Unable to fetch data.');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1001_LEVEL', 'ERROR');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1002_LEVEL', 'ERROR');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1003_LEVEL', 'ERROR');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1004_LEVEL', 'ERROR');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._1005_LEVEL', 'ERROR');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._3001', 'The remote record is not available.');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._3002', 'Unable to get the remote record.');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._3003', 'Unable to get some attribute values for the remote record.');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._3001_LEVEL', 'ERROR');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._3002_LEVEL', 'ERROR');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB._3003_LEVEL', 'WARN');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB.RESOURCE_LOAD_ERROR', 'Resource Load Error');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB.RESOURCE_LOAD_WARNING', 'Resource Load Warning');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB.RESOURCE_LOAD_SUCCESSFUL', 'Resource Load Successful');
+bundleHandler.set('com.ptc.core.ui.remoteMessagesRB.RESOURCE_LOAD_INPROGRESS', 'Resource Load In Progress');
+bundleHandler.set('com.ptc.core.ui.tableRB.VIEW_SELECTED_OBJECTS_ONLY', 'View Selected Objects Only');
+bundleHandler.set('com.ptc.core.ui.tableRB.DEFAULT_TABLE_VIEW_NAME', 'User View {0}');
+bundleHandler.set('com.ptc.core.ui.tableRB.SEARCH_IN_PROGRESS', 'Searching...');
+bundleHandler.set('com.ptc.core.ui.tableRB.CLEAR_SEARCH_IN_TABLE', 'Clear');
+bundleHandler.set('com.ptc.core.ui.tableRB.SEARCH_IN_TABLE', 'Search in table');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMN_SORT_ASCENDING_TEXT', 'Sort Ascending');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMN_SORT_DESCENDING_TEXT', 'Sort Descending');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMNS_TEXT', 'Columns');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMNS_MULTIPLE_LABELS', 'See All Labels');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMN_GROUP_BY_TEXT', 'Group By This Field');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMN_SHOW_IN_GROUPS_TEXT', 'Show in Groups');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMN_LOCK_TEXT', 'Lock');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMN_UNLOCK_TEXT', 'Unlock');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_DISPLAYED_LOAD_COMPLETE_MESSAGE', '#{total} objects');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_DISPLAYED_MORE_MESSAGE', '#{displayed} of more than #{total} objects');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_TEXT', 'This is Windchill, a web-based master product data management repository, enabling global access to current, accurate information from myriad sources. Do more. Know more. Get more.');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMN_WRAP_TEXT', 'Wrap Text');
+bundleHandler.set('com.ptc.core.ui.tableRB.TABLE_COLUMN_UNWRAP_TEXT', 'Unwrap');
+bundleHandler.set('com.ptc.core.ui.tableRB.NON_EXPORTABLE_COLUMNS', 'selection,checker,nmActions,infoPageAction,formatIcon,openAsscContent,search_thumbnail,FBDiscuss,FBRouted,FBDeliverables,smallThumbnail,descriptionRollover,level,wsobjActions,compare,launchIncorpHangingChange,mailToCreator,backingVersionOid,selectChoicesAction');
+bundleHandler.set('com.ptc.core.ui.navigationRB.INFO_PAGE_NEW_TAB', 'New Tab {0}');
+bundleHandler.set('com.ptc.core.ui.navigationRB.INFO_PAGE_ADD_NEW_TAB', '+');
+bundleHandler.set('com.ptc.core.ui.navigationRB.okDialogButton', 'OK');
+bundleHandler.set('com.ptc.core.ui.navigationRB.cancelDialogButton', 'Cancel');
+bundleHandler.set('com.ptc.core.ui.navigationRB.RENAME_TAB_MENU_LABEL', 'null');
+bundleHandler.set('com.ptc.core.ui.navigationRB.RENAME_TAB_PROMPT_TITLE', 'Rename Tab');
+bundleHandler.set('com.ptc.core.ui.navigationRB.RENAME_TAB_PROMPT_TEXT', 'Name');
+bundleHandler.set('com.ptc.core.ui.navigationRB.RENAME_TAB_NAME_EMPTY', 'Enter a name for the tab');
+bundleHandler.set('com.ptc.core.ui.navigationRB.RENAME_TAB_CHARS_EXCEEDED', 'Maximum field length is 60 characters');
+bundleHandler.set('com.ptc.core.ui.navigationRB.RENAME_TAB_DUPLICATE_NAME', 'A tab with this name already exists');
+bundleHandler.set('com.ptc.core.ui.navigationRB.CLOSE_TAB_CONTEXT_MENU_TITLE', 'null');
+bundleHandler.set('com.ptc.core.ui.navigationRB.LOADING', 'Loading...');
+bundleHandler.set('com.ptc.core.ui.navigationRB.QUICK_LINKS', 'Quick Links');
+bundleHandler.set('com.ptc.core.ui.navigationRB.RECENT_LIST', 'Recently Accessed');
+bundleHandler.set('com.ptc.core.ui.navigationRB.UNABLE_TO_CONNECT', 'Unable to connect to server.');
+bundleHandler.set('com.ptc.core.ui.navigationRB.MY_TAB_MENU', 'Customize');
+bundleHandler.set('com.ptc.core.ui.navigationRB.TAB_STATUS_PUBLIC', 'Public tab - content is viewable by the users in your site or organization.');
+bundleHandler.set('com.ptc.core.ui.navigationRB.WIN_TITLE_HOME_TAB_HOME', 'Home');
+bundleHandler.set('com.ptc.core.ui.navigationRB.WIN_TITLE_HELP_TAB_HELP', 'Help');
+bundleHandler.set('com.ptc.core.ui.navigationRB.NAVIGATION_TITLE', 'Navigation');
+bundleHandler.set('com.ptc.core.ui.navigationRB.RECENT_LIST', 'Recently Accessed');
+bundleHandler.set('com.ptc.core.ui.navigationRB.NAVIGATOR_TITLE', 'Navigator');
+bundleHandler.set('com.ptc.core.ui.navigationRB.EXPAND_NAVIGATOR_BAR', 'Expand');
+bundleHandler.set('com.ptc.core.ui.navigationRB.COLLAPSE_NAVIGATOR_BAR', 'Collapse');
+bundleHandler.set('com.ptc.core.ui.navigationRB.WIN_TITLE_HOME_TAB_WINDCHILL_HOME', 'Windchill - Home');
+bundleHandler.set('com.ptc.core.ui.navigationRB.MININAVTHUMBPANE', 'Navigate Thumbnails');
+bundleHandler.set('com.ptc.core.ui.navigationRB.VISUALIZATION_TITLE', 'Visualization');
+bundleHandler.set('com.ptc.core.ui.navigationRB.WINDCHILL_LANGUAGE_CONFIGURATION', 'Windchill Language Configuration');
+bundleHandler.set('com.ptc.core.ui.navigationRB.SELECT_LANGUAGE', 'Search for a language');
+bundleHandler.set('com.ptc.core.ui.navigationRB.LANGUAGE_CHOICES', 'Language Choices');
+bundleHandler.set('com.ptc.core.ui.navigationRB.MOVE_UP_BUTTON_LABEL', 'Move Up');
+bundleHandler.set('com.ptc.core.ui.navigationRB.MOVE_DOWN_BUTTON_LABEL', 'Move Down');
+bundleHandler.set('com.ptc.core.ui.navigationRB.MOVE_TO_TOP_BUTTON_LABEL', 'Move to Top');
+bundleHandler.set('com.ptc.core.ui.navigationRB.REMOVE_BUTTON_LABEL', 'Remove');
+bundleHandler.set('com.ptc.core.ui.navigationRB.ADD_BUTTON_LABEL', 'Add');
+bundleHandler.set('com.ptc.core.ui.navigationRB.OK_BUTTON_LABEL', 'OK');
+bundleHandler.set('com.ptc.core.ui.navigationRB.CANCEL_BUTTON_LABEL', 'Cancel');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.DISPLAY_OPTION_TOOLTIP', 'Table display options');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.CLEAR_ALL_SELECTION_MESSAGE', 'Clear all selections across all pages');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.STOP_LOADING', 'Stop Loading');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.SELECT_ALL_CURRENT_PAGE', 'Select all rows on this page');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.FIT_SEARCH_NEXT_TOOLTIP', 'Next match');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.FIT_SEARCH_PREV_TOOLTIP', 'Previous match');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.SELECT_ALL', 'Select all rows');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.FIT_FIND_IN_PROMPT', 'Find in tree');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.NEXT_PAGE', 'Next');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.PREVIOUS_PAGE', 'Previous');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.MORE_RESULTS_TOOLTIP', 'More Results');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.PREVIOUS_RESULT_TOOLTIP', 'Previous Results');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.PANEL_RESIZER_TOOLTIP', 'Resize table');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.COLLAPSE_TABLE', 'Collapse table');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.EXPAND_TABLE', 'Expand table');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.SAVE_VIEW', 'Save View');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.COLUMN_FILTER', 'Column Filter');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.CLEAR_ALL_FILTERS', 'Clear All Filters');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.BLANK', 'Blank');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.BEFORE', 'Before');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.AFTER', 'After');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.ON', 'On');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.FILTERING', 'Filtering...');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.CONFIRM_EXTERNAL_SITE', 'You are navigating to an external site. Click OK to continue.');
+bundleHandler.set('com.ptc.windchill.option.optionResource.GROUP', 'Group');
+bundleHandler.set('com.ptc.windchill.option.optionResource.SELECTGROUP', 'Select a group...');
+bundleHandler.set('com.ptc.windchill.option.optionResource.CLEARALL', 'Clear all values');
+bundleHandler.set('com.ptc.windchill.option.optionResource.TITLE_OVERRIDEWINDOW', 'Override Option Set Revision');
+bundleHandler.set('com.ptc.windchill.option.optionResource.OK_BUTTON_LABEL', 'OK');
+bundleHandler.set('com.ptc.windchill.option.optionResource.SELECTVERSION', 'Select a revision...');
+bundleHandler.set('com.ptc.windchill.option.optionResource.ERRNOVERSIONSELECTED', 'Select a revision.');
+bundleHandler.set('com.ptc.windchill.option.optionResource.CANCEL_BUTTON_LABEL', 'Cancel');
+bundleHandler.set('com.ptc.windchill.option.optionResource.CONFIRM_TITLE', 'Confirm');
+bundleHandler.set('com.ptc.windchill.option.optionResource.CONFIRM_MSG', 'Are you sure you want to clear all choice selections?');
+bundleHandler.set('com.ptc.windchill.option.optionResource.GROUP', 'Group');
+bundleHandler.set('com.ptc.windchill.option.optionResource.LABELALL', 'All');
+bundleHandler.set('com.ptc.windchill.option.optionResource.SUMMARY_TITLE', 'Summary');
+bundleHandler.set('com.ptc.windchill.option.optionResource.TEMPLATE_DROPDOWN_LABEL', 'Option Set:');
+bundleHandler.set('com.ptc.windchill.option.optionResource.VERSION_DROPDOWN_LABEL', 'Revision:');
+bundleHandler.set('Ext_PagingToolbar_strings', {
+   "firstText": "First page",
+   "lastText": "Last page",
+   "nextText": "Next page",
+   "refreshText": "Refresh",
+   "beforePageText": "Page ",
+   "prevText": "Previous page",
+   "afterPageText": " of {0}"
+});
+bundleHandler.set('com.ptc.core.ui.componentRB.ACTIONS', 'Actions');
+bundleHandler.set('com.ptc.core.ui.componentRB.SITE_ADMIN_PUBLIC_HOMEPAGE_TAB_INLINE_HELP', 'Changes you make to the Public tab are carried forward to the home pages of all users in your site except those users who have already modified their home pages.');
+bundleHandler.set('com.ptc.core.ui.componentRB.MESSAGE_DIALOG_TITLE', 'Message');
+bundleHandler.set('com.ptc.windchill.enterprise.search.client.searchClientResource.VIEW_SAVED_SEARCH_LABEL', 'View Search History and Saved Searches');
+bundleHandler.set('com.ptc.windchill.enterprise.search.client.searchClientResource.ADVANCED_SEARCH_LABEL', 'Advanced Search');
+bundleHandler.set('com.ptc.windchill.enterprise.search.client.searchClientResource.SEARCH_LABEL', 'Search');
+bundleHandler.set('com.ptc.windchill.enterprise.search.client.searchClientResource.ALL_TYPE_LABEL', 'All Object Types');
+bundleHandler.set('com.ptc.windchill.enterprise.search.client.searchClientResource.CHOOSE_TYPE_LABEL', 'Choose a type');
+bundleHandler.set('com.ptc.windchill.enterprise.search.client.searchClientResource.EDIT_CRITERIA_LINK', 'Edit Criteria');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_THUMBNAIL_NAVIGATOR', 'Thumbnail Navigator');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_HOME', 'Home');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_BACK', 'Back one thumbnail');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_FORWARD', 'Forward one thumbnail');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_FORWARD_ALL', 'Forward all');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_COPY_TO_CLIPBOARD', 'Copy to clipboard');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_VIEW_INFORMATION', 'View information');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_OPEN_IN_VIEWER', 'Open default Representation in Viewer');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_DISABLE_ROLLOVER', 'Thumbnail is currently unlocked. Click to lock thumbnail.');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_ENABLE_ROLLOVER', 'Thumbnail is currently locked. Click to unlock thumbnail.');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_ROLLOVER_DISABLED', 'thumbnail locked');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_RETURN_TO', 'Return to {0}');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_WHERE_USED', 'Where Used');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_USES', 'Uses');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_RELATED', 'Related');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_DISPLAY_CAD', 'Toggle from Part to CAD document');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_DISPLAY_PART', 'Toggle from CAD document to Part');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_NO_VIEWER_DATA', 'No Viewer Data Available');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_NUMBER', 'Number:');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_NAME', 'Name:');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_VERSION', 'Version:');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_STATE', 'State:');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_CONTEXT', 'Context:');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_SECURED_INFORMATION', '(Secured information)');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_REFRESH', 'Refresh');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_HELP', 'Help');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_DESCRIPTION', 'Description:');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_ASSIGNEE', 'Assignee:');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_HARD', 'Interference');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_SOFT', 'Clearance');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_TOUCH', 'Contact');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_REPORT', 'Interference Detection Report');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_CREATED_CURRENT', 'Created:');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_OPEN_STRUCTURE_IN_PV', 'Open Structure in Creo View');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_OPEN_DOCUMENT_IN_PV', 'Open Document Content in Creo View');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_PUBLISH', 'Create Default Representation');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_NOT_PUBLISHABLE', 'Not Publishable');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_ADDTOPV_VIEW', 'Open in Creo View');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_ZOOM_ALL', 'Zoom All');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_SET_SPIN_CENTER', 'Set Spin Center');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_COPY_IMAGE', 'Copy Image');
+bundleHandler.set('com.ptc.wvs.server.ui.uiResource.TN_OPEN_IN_PRODUCTVIEW', 'Open default Representation in Creo View');
+bundleHandler.set('com.ptc.windchill.enterprise.change2.change2ClientResource"SUBMIT_NOW_BUTTON', 'Submit Now');
+bundleHandler.set('com.ptc.windchill.enterprise.change2.change2ClientResource"SUBMIT_LATER_BUTTON', 'Submit Later');
+bundleHandler.set('com.ptc.windchill.enterprise.change2.change2ClientResource"SUBMIT_NOW_MESSAGE', '<br><b>CONFIRMATION</b>: Submit the change object now?<br><br>Click &quot;Submit Now&quot; to submit the change object now.<br>Click &quot;Submit Later&quot; to submit the change object at another time.');
+PTC.attributeHelper.set("WVSPopup.baseURL", 'http://vpsplm05.chnsoftcell.com/Windchill/');
+PTC.attributeHelper.set("WVSPopup.options", '-3618616 -1;0.8925389352890299 0.4472619053005489 -0.05771513718295648 -0.15737869562426265 0.4288489645953114 0.8895619774524623 0.42261826174069944 -0.7848855672213958 0.4531538935183251;');
+PTC.attributeHelper.set("WVSPopup.helpUrl", 'https://support.ptc.com/help/windchill/r12.1.2.0/index.html?id=ObjectOviewMiniInfoPageRef&locale=en-US');
+PTC.attributeHelper.set("formBased", false);
+PTC.attributeHelper.set("PTC.navigation.FORM_BASED_AUTH_RESPONSE_FLAG",'\x3Cform\x20method\x3D\x22POST\x22\x20action\x3D\x22j_security_check\x22\x20id\x3D\x22login\x22\x3E');
+PTC.attributeHelper.set("PTC.learningConnector.WINDCHILL_VERSION", '12.1');
+PTC.attributeHelper.set("PTC.learningConnector.WINDCHILL_LOCALE", "en_US");
+PTC.attributeHelper.set("PTC.WINDCHILL_LOCALE_TAG", 'en-US');
+PTC.attributeHelper.set("PTC.NUMBER_FORMAT.GROUPING_SEPARATOR_ENABLED", true);
+PTC.attributeHelper.initializeVariables = function() {
+    // Use 'this' to change variables on the current window
+    // When the API is called for jstables/wizards, 'this' will be the iframe/popup window
+    this.Ext.grid.CheckboxSelectionModel.prototype.header = "<div ext:qtip=\""+bundleHandler.get('com.ptc.netmarkets.util.utilResource.SELECT_ALL')+"\" class=\"x-grid3-hd-checker\">&#160;</div>";
+ 
+    // set the default Ext "Loading" text to be our localized version of this string
+    this.Ext.Updater.defaults.indicatorText = '<div class="loading-indicator">' + bundleHandler.get("com.ptc.core.ui.navigationRB.LOADING") + '</div>';
+};
+PTC.attributeHelper.initializeVariables.call(window);
+(function() 
+{
+    PTC.folderBrowser.tableIds.table = {"ORGSITE":"folderbrowser_OrgSite","PJL":"folderbrowser_PJL","QMS":"folderbrowser_QMS","PDM":"folderbrowser_PDM","AGREEMENT":"netmarkets.agreements.agreements_list","UNKNOWN":"folderbrowser_table","PROGRAM":"folderbrowser_Program"};
+    PTC.folderBrowser.tableIds.tree = 'folderbrowser_tree';
+    Ext.util.Observable.observeClass (Ext.grid.GridPanel);
+
+    // Set functions on Folder Browser Tree and Table as they are being rendered
+    Ext.grid.GridPanel.on ('beforerender', function (table)
+    {
+        var tableId = table.id;
+
+        // If Folder Browser tree, set functions ...
+        if (tableId === PTC.folderBrowser.tableIds.tree)
+        {
+            PTC.folderBrowser.callbacks.beforeRenderTree (table);
+        }
+
+        // If Folder Browser table,  set functions ...
+        for (var key in PTC.folderBrowser.tableIds.table) 
+        {
+            var fbTableId = PTC.folderBrowser.tableIds.table [key];
+            if (tableId === fbTableId) 
+            {
+                PTC.folderBrowser.callbacks.beforeRenderTable (table);
+            }
+        }
+    });
+})();
+PTC.attributeHelper.set ("partClasses", ["wt.part.WTPart"]);
+PTC.search.isSearchValidationEnabled=true
+//This variable is to read the wt.query.singleWildCard property value from wt.property file
+PTC.search.singleWildCard = '?'
+//This variable control rendering search UI based on user profile
+PTC.search.renderSearch =true
+//This variable control rendering classification search UI based on user profile
+PTC.search.renderClassification =true
+PTC.search.enableEmptySearch=false
+PTC.search.showXmlTagSearchDisableMessage=false
+PTC.search.advSearchHelpUrl = 'https://support.ptc.com/help/windchill/r12.1.2.0/index.html?id=LclSrchAdvancedSearchPerform&locale=en-US';
+PTC.search.searchHistoryHelpUrl = 'https://support.ptc.com/help/windchill/r12.1.2.0/index.html?id=LclSrchHistorySavedSearchAbout&locale=en-US';
+PTC.search.clfExplorerHelpUrl= 'https://support.ptc.com/help/windchill/r12.1.2.0/index.html?id=WCClassSearchExplorer&locale=en-US';
+//The following code is just to render the help icon. By default Search History page gets loaded so configuring help for it.
+var helpIconConfig={"url":"https://support.ptc.com/help/windchill/r12.1.2.0/index.html?id=LclSrchHistorySavedSearchAbout&locale=en-US"};
+PTC.navigator.configureHelpIcon('object_search_navigation',helpIconConfig);
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.SERVER_ERROR', 'ERROR: ');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.SERVER_WARNING', 'WARNING: ');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.MAX_DATASOURCE_LIMIT_REACHED_MESSAGE_TABLE_LEVEL', 'WARNING: Table size limit reached');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.MAX_DATASOURCE_LIMIT_REACHED_MESSAGE', 'WARNING: Table size limit reached');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.QUERY_LIMIT_REACHED', 'WARNING: Query limit reached');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.PARTIAL_RESULTS_TIMEOUT', 'Tree data is incomplete. The retrieval of children for one or more nodes has timed out.');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.LOADING_CANCELLED_BY_USER', 'WARNING: Table loading stopped');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.SORTING_ON_INCOMPLETE_DATA_WARNING_MESSAGE', 'WARNING: Only loaded objects were sorted');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.SORTING_ON_INCOMPLETE_DATA_DETAILED_MESSAGE', 'If you did not find the object you are looking for, allow the table to finish loading and sort again.');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.STOP_LOADING', 'Stop Loading');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.MAX_DATASOURCE_LIMIT_REACHED_MESSAGE_2', 'If your object is not in the table, either narrow your search criteria, use the View drop-down to apply a filter, or click Next.');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.SORTING_WHEN_MAX_LIMIT_REACHED_WARNING', 'WARNING: Only the objects currently displayed in the table have been sorted.');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.SORTING_WHEN_MAX_LIMIT_REACHED_DETAILED_MESSAGE', 'If you did not find the object you are looking for, narrow your search criteria, apply a filter by using a table view, or click Next and sort again.');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.MAX_DATASOURCE_LIMIT_REACHED_MESSAGE_TREE_LEVEL', 'WARNING: Tree size limit reached');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.MAX_DATASOURCE_LIMIT_REACHED_MESSAGE_TREE', 'The tree cannot be expanded further. Collapse unneeded nodes or use Find in Tree to locate your object(s).');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.QUERY_LIMIT_REACHED_DETAILED_MESSAGE', 'If you do not see your object, search within the table, use the View drop-down to apply a filter, or click Next');
+bundleHandler.set('com.ptc.netmarkets.util.utilResource.TREE_LOADING_CANCELLED_BY_USER', 'WARNING: Tree loading stopped');
+</script>
+<div id="header_gradient"></div>
+    <div id="background_image"><img id="bodyProgress" class="progress" src="netmarkets/images/sp.gif" width="32" height="32" /></div>
+    <noscript><div style="padding: 10px 10px; font-size: 1.2em">JavaScript is not accessible</div></noscript>
+<script type="text/javascript">
+        PTC.navigation.override();
+        PTC.navigation.loadShell();
+        </script>
+<script type="text/javascript">
+setTimeout('PTC.console.setConsoleInterval("http://vpsplm05.chnsoftcell.com/Windchill/app/#ptc1/object/checkConsole")',3000);
+    function eventManagerConsole(event) {
+        var newWindow=void(parent.wfWindowOpen('http://vpsplm05.chnsoftcell.com/Windchill/servlet/WindchillAuthGW/wt.enterprise.URLProcessor/URLTemplateAction?u8&action=EventConsole', 'console', 'resizable=yes,scrollbars=yes,menubar=no,toolbar=no,location=no,status=no,width=900,height=600'));
+        Event.stop(event);
+        return false;
+    }
+</script>
+<script language="JavaScript">
+if (!('wfalert' in window)) {PTC.navigation.loadScript("/templates/cadx/common/trlUtils.js");
+}</script>
+<script language="JavaScript">
+if (!('wvsimt' in window)) {PTC.navigation.loadScript("/wtcore/jsp/wvs/thumbviewer_wvs.js");
+PTC.navigation.loadScript("/wtcore/jsp/wvs/visminithumb.js");
+}</script>
+<SCRIPT Language="Javascript">
+function createCDialogWindow(dialogURL, dialogName, w, h, statusBar, scrollBar) {
+createCDialogWindow(dialogURL, dialogName, w, h, statusBar, scrollBar, null);
+}
+function createCDialogWindow(dialogURL, dialogName, w, h, statusBar, scrollBar, theForm) {
+if( typeof(_use_wvs_cookie) != "undefined" ) {
+var cookie_value = document.cookie;
+if( cookie_value != null ) {
+var loc = cookie_value.indexOf("wvs_ContainerOid=");
+if( loc >= 0 ) {
+var subp = cookie_value.substring(loc+4);
+loc = subp.indexOf(";");
+if( loc >= 0 ) subp = subp.substring(0, loc);
+dialogURL += "&" + subp;
+}
+}
+}
+else {
+var vm_url = "" + top.document.location;
+if( vm_url != null ) {
+var loc = vm_url.indexOf("ContainerOid=");
+if( loc < 0 ) {
+loc = vm_url.indexOf("/listFiles.jsp?oid=");
+if( loc >= 0 ) {
+vm_url = "ContainerOid=" + vm_url.substring(loc+19);
+loc = 0;
+}
+}
+if( loc >= 0 ) {
+var subp = vm_url.substring(loc);
+loc = subp.indexOf("&");
+if( loc >= 0 ) subp = subp.substring(0, loc);
+if( dialogURL.indexOf("/blank.jsp?")>0 ) {
+loc = dialogURL.indexOf("fname=");
+if( loc >= 0 ) {
+var fname = dialogURL.substring(loc+6);
+loc = fname.indexOf("&");
+if( loc >= 0 ) fname = fname.substring(0, loc);
+try {
+if( document.forms[fname].action.indexOf("ContainerOid=")<0 ) {
+document.forms[fname].action += "&" + subp;
+}
+} catch(e) {}
+}
+}
+dialogURL += "&" + subp;
+}
+}
+}
+if(theForm != null) {
+tempAction = theForm.action;
+tempTarget = theForm.target;
+ele = document.createElement("input");
+ele.type = 'hidden';
+ele.name= 'ActionSource';
+ele.value='PJLseedObjects';
+theForm.appendChild(ele);
+theForm.action = dialogURL;
+theForm.target = dialogName;
+}
+var mform = getMainForm();
+if(!mform.windowNameForCookie){
+ mform.windowNameForCookie ={};
+}
+mform.windowNameForCookie.value = 'edrview_window';
+var sizeDataFromCookie = getWindowSizeFromCookie('edrview_window');
+ if (sizeDataFromCookie != null){
+w = sizeDataFromCookie.width;
+h = sizeDataFromCookie.height;
+ }
+var newwin = createDialogWindow(dialogURL, dialogName, w, h, statusBar, scrollBar);
+if(theForm != null) {
+theForm.submit();
+theForm.action = tempAction;
+theForm.target = tempTarget;
+theForm.removeChild(ele);
+}
+}
+function createDialogWindow(dialogURL, dialogName, w, h, statusBar, scrollBar) {
+if( statusBar == null ) statusBar = 0;
+if( scrollBar == null ) scrollBar = 1;
+var opts = "toolbar=0,location=0,directory=0,status=" + statusBar + ",menubar=0,scrollbars="+scrollBar+",resizable=1,width=" + w + ",height=" + h;
+createDialogWindowOptions(dialogURL, dialogName, opts);
+}
+
+function createDialogWindowOptions(dialogURL, dialogName, opts) {
+if (PTC.wvs.forceuseplugin != null) dialogURL = dialogURL+"&forceuseplugin="+PTC.wvs.forceuseplugin;
+if ( opts == "" ) {
+if (navigator.userAgent.indexOf("Mozilla/4.") >= 0 && navigator.userAgent.indexOf("MSIE") == -1) {
+opts = "toolbar=1,location=1,directory=1,status=1,menubar=1,scrollbars=1,resizable=1";
+}
+}
+if( dialogName.indexOf("VisNav") == 0 ) opts = opts + ",top=0,left=0";
+if( typeof(checkaddtopv) == "function" && checkaddtopv(dialogURL, dialogName, opts) ) return;
+var newwin = wfWindowOpen(dialogURL, dialogName, opts);
+if( typeof(setPVLiteWin) == "function" ) setPVLiteWin(newwin, dialogName);
+if( newwin != null ) newwin.focus();
+return newwin;
+}
+function closeDialogWindow() { 
+wfWindowClose();
+}
+function evalJspResult(aEvent,aURL) {
+var mOid = null; var mContainerOid = null; var mRowOid = null; var mRowContainerOid = null;
+var mWsName = null;
+mOid = extractParamValue(decodeURIComponent(window.location.href),"oid");
+if ((mOid == null) || (mOid.length < 1)) {
+mOid = extractParamValue(decodeURIComponent(window.location.href),"objref");
+}
+mWsName = extractParamValue(decodeURIComponent(window.location.href),"wsName");
+mContainerOid = extractParamValue(decodeURIComponent(window.location.href),"ContainerOid");
+var mEvent = (aEvent != null) ? aEvent : event;
+var mTarget = null;
+if (mEvent.currentTarget) {
+mTarget = mEvent.currentTarget;
+} else {
+mTarget = mEvent.srcElement;
+}
+if (mTarget) {
+var mTRnode = getParentNodeByTag(mTarget,"TR");
+if (mTRnode && (mTRnode.nodeName == "TR")) {
+var mAtt = mTRnode.getAttribute("onclick");
+if (mAtt) {
+var mOnclick = mAtt.toString();
+var mItems = mOnclick.split(",");
+for (var i = 0; (i < mItems.length) && ((mRowOid == null) || (mRowContainerOid == null)); i++) {
+var mItem = trimString(mItems[i]);
+if (mItem == "'oid'") {
+i++;
+var tmp = trimString(mItems[i]);
+mRowOid = tmp.substring(1,tmp.length-1);
+} else if (mItem == "'ContainerOid'") {
+i++;
+var tmp = trimString(mItems[i]);
+mRowContainerOid = tmp.substring(1,tmp.length-1);
+}
+}
+}
+}
+}
+if ((mRowContainerOid == null || !(mRowContainerOid.length > 0)) && (mContainerOid == null || !(mContainerOid.length > 0)) && mOid!=null && mOid.indexOf("Project2")!= -1) {
+mContainerOid = mOid;
+}
+var mDelim = "?";
+if (aURL.indexOf(mDelim) >= 0) {
+mDelim = "&";
+}
+if ((mOid != null) && (mOid.length > 0)) {
+aURL += mDelim + "oid=" + mOid;
+mDelim = "&";
+}
+if ((mWsName != null) && (mWsName.length > 0)) {
+aURL += mDelim + "wsName=" + mWsName;
+mDelim = "&";
+}
+if ((mContainerOid != null) && (mContainerOid.length > 0)) {
+aURL += mDelim + "ContainerOid=" + mContainerOid;
+mDelim = "&";
+}
+if ((mRowOid != null) && (mRowOid.length > 0) && !"undefined".equalsIgnoreCase(rowOid)) {
+aURL += mDelim + "rowOid=" + mRowOid;
+mDelim = "&";
+}
+else if ( (mRowOid == null) && PTC.menu.contextOid ) {
+mRowOid=PTC.menu.contextOid;
+aURL += mDelim + "rowOid=" + mRowOid;
+mDelim = "&";
+}
+if ((mRowContainerOid != null) && (mRowContainerOid.length > 0)) {
+aURL += mDelim + "rowContainerOid=" + mRowContainerOid;
+mDelim = "&";
+}
+if (getMainForm()) {
+if(getMainForm().changeItemRef) {
+aURL += mDelim + "changeItem=" + getMainForm().changeItemRef.value;
+mDelim = "&";
+}
+if(getMainForm().changeableRef) {
+aURL += mDelim + "changeable=" + getMainForm().changeableRef.value;
+mDelim = "&";
+}
+}
+var mCombo = document.getElementById('repsAndMarkups_filterComboBox');
+if (mCombo) {
+aURL += mDelim + "filter=" + mCombo.value;
+}
+if (requestHandler) {
+var mOpts = {asynchronous: false};
+var mReq = requestHandler.doRequest(aURL,mOpts);
+if (mReq && mReq.responseText) {
+var mResp = trimString(mReq.responseText);
+if (mResp.length > 0) {
+eval(mResp);
+}
+}
+}
+return false;
+}
+function copyToCommonClipboard(copyToClipboardURL)
+{
+var ContainerOid = "";
+if (typeof(_use_wvs_cookie) != "undefined") {
+var documentCookie = document.cookie;
+if (documentCookie != null) {
+var start = documentCookie.indexOf("wvs_ContainerOid=");
+if (start >= 0) {
+start += 4;
+var end = documentCookie.indexOf(";",start + 1);
+ContainerOid = (end > start) ? documentCookie.substring(start,end) : cookie_value.substring(start);
+}
+}
+}
+var url = copyToClipboardURL;
+if (ContainerOid.length > 0) {
+url += "&" + ContainerOid;
+}
+var xmlhttp = newHttp();
+xmlhttp.open("GET", url, false);
+xmlhttp.setRequestHeader('Content-Type','application/x-www-form-urlencoded');
+xmlhttp.send(null);
+if (xmlhttp.responseText && xmlhttp.responseText.length > 0) {
+var msg = trimString(xmlhttp.responseText);
+if (msg && msg.length > 0) {
+wfalert(msg);
+}
+}
+}
+function trimString(str) {
+str = this != window? this : str;
+return str.replace(/^\s+/g, '').replace(/\s+$/g, '');
+}
+</SCRIPT>
+<script type="text/javascript" src="templates/htmlcomp/cs/csusage.js"></script>
+</body>
+</html>
